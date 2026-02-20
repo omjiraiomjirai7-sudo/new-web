@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <script src="script.js"></script>
+
+    <header>
+        <nav>
+            <h2>ShopZone</h2>
+            <div class="cart" onclick="toggleCart()">
+                🛒 Cart (<span id="cartCount">0</span>)
+            </div>
+        </nav>
+        <section class="hero">
+            <h1>Online Shopping Store with Great Deals</h1>
+            <h2>Best Products • Best Prices</h2>
+        </section>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Signup</a>
+            <a href="cart.html">Cart</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="profile.html">Profile</a>
+            <a href="orders.html">Orders</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="faq.html">FAQ</a>
+            <a href="support.html">Support</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="returns.html">Returns</a>
+            <a href="shipping.html">Shipping</a>
+            <a href="payment.html">Payment</a>
+            <a href="track.html">Track Order</a>
+            <a href="newsletter.html">Newsletter</a>
+            <a href="blog.html">Blog</a>
+            <a href="careers.html">Careers</a>
+            <a href="affiliate.html">Affiliate</a>
+            <a href="giftcards.html">Gift Cards</a>
+        </nav>
+
+    </header>
+
+    <section class="products">
+        <div class="product">
+            <img src="Tshirt.jpg">
+            <h3>T-Shirt</h3>
+            <p>$20</p>
+            <a href="cart.html"><button onclick="addToCart('T-Shirt', 20)">Add to Cart</button></a>
+        </div>
+
+        <div class="product">
+            <img src="shoose.jpg">
+            <h3>Shoes</h3>
+            <p>$50</p>
+            <a href="cart.html"><button onclick="addToCart('Shoes', 50)">Add to Cart</button></a>
+        </div>
+
+        <div class="product">
+            <img src="watch.jpg">
+            <h3>Watch</h3>
+            <p>$80</p>
+            <a href="cart.html"><button onclick="addToCart('Watch', 80)">Add to Cart</button></a>
+        </div>
+
+        <div class="product">
+            <img src="bag.jpg">
+            <h3>Bag</h3>
+            <p>$35</p>
+            <a href="cart.html"><button onclick="addToCart('Bag', 35)">Add to Cart</button></a>
+        </div>
+    </section>
+
+    <!-- CART -->
+    <div class="cart-box" id="cartBox">
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+        <p class="total">Total: $<span id="total">0</span></p>
+        <button class="close" onclick="toggleCart()">Close Cart</button>
+    </div>
+
+    <footer>
+        <p>© 2026 ShopZone</p>
+    </footer>
+
+
+
+</body>
+
+</html>
